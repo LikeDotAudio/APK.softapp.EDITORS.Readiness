@@ -73,3 +73,22 @@ A problem card also publishes a retained record on `APK.audio/System/Problems/{s
 |---|---|
 | ISO 16739-1:2024 (IFC4X3_ADD2) | the `.ifc` twin of the saved model |
 | ISO 8601 | dates in the block and the schedule |
+
+## Other contracts
+
+| Item | Contract | Kept by |
+|---|---|---|
+| exports | `READINESS_STAGES`, `readinessLabel`, `stageRank`, `calculateGroupReadiness`, `readinessBadge`, `readinessTitle`, `estimateTimeToAir` | [`js/readinessApp.js:19`](../../js/readinessApp.js#L19) |
+| IFC sets | `APK_Readiness.StageCode`, `APK_Identity` (IdentityKey, MacAddress), `Pset_ManufacturerOccurrence.SerialNumber` | [`js/readinessIfc.js:75`](../../js/readinessIfc.js#L75) |
+| display registration | also `id`, `role`, `route` `#/editors-readiness`, `topic` `APK.audio/Gui/Display/Readiness` | [`display.json:2`](../../display.json#L2) |
+| table | APKTable ids `readiness-assets`, `readiness-discovered` | [`js/readinessApp.js:314`](../../js/readinessApp.js#L314) |
+
+## Audit coverage
+
+Line-by-line audit of the source. Files under `vendor/` and `Documentation/` are not included.
+
+Read: display.json, config/discovery.json, js/readinessModel.js, js/readinessApp.js, js/readinessIfc.js, js/ifc/ifcOut.mjs (same bytes as EDITORS.RACI).
+
+Not read: js/bimLibrary.js, index.html, css/theme.css, package.json, tests/*, README.md (js/ifc/apk-ifc.mjs is generated).
+
+Rows above that concern the files that were not read were not re-checked.
