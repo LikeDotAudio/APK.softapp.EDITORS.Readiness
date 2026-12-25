@@ -70,4 +70,4 @@ Inside the CAD, **Save** puts the block in the drawing. Standalone, **Save** wri
 
 - The time to air is a simple estimate: half a day for each ten percent of work that remains.
 - An empty plan shows 0 percent and about 5 days.
-- The model records that an IP address was confirmed. It does not record the address.
+- The model records the confirmation of an IP address. It does not record the address.
